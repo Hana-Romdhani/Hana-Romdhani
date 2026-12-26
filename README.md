@@ -40,6 +40,13 @@ I'm a **Software Engineering** , specializing in **Full-Stack Web Development** 
 [👉 Achat_DEVOPS Repository-Frontend](https://github.com/Hana-Romdhani/CRUDFrontDevops)<br>
 [Docker Repository](https://hub.docker.com/u/romdhanihana)
 - 📊 Interested in data visualization and analytics tools to power decision-making.
+
+---
+### 🧩 Recent Projects
+- [**Hanar.focusapp**](https://github.com/Hana-Romdhani/Hanar.focusapp) — A responsive focus app with candlelit photography, warm bronze accents, and elegant typography.
+- [**AI Job Tracker Automation**](https://github.com/Hana-Romdhani/ai-job-tracker-automation) — AI-powered job application tracking and automation using n8n, Ollama, MongoDB Atlas and Streamlit.
+- [**SCADA Monitoring Platform**](https://github.com/Hana-Romdhani/scada-monitoring-platform)
+
 ---
 ### 📈 GitHub Stats
 ![Hana's GitHub stats](https://github-readme-stats.vercel.app/api?username=Hana-Romdhani&show_icons=true&theme=radical)
@@ -48,4 +55,3 @@ I'm a **Software Engineering** , specializing in **Full-Stack Web Development** 
 ---
 
 ⭐️ **“Let's build something amazing together!”**
-
