@@ -43,8 +43,7 @@ I'm a **Software Engineering** , specializing in **Full-Stack Web Development** 
 
 ---
 ### 🧩 Recent Projects
-- [**Hanar.focusapp**](https://github.com/Hana-Romdhani/Hanar.focusapp) |  [**live**](https://856792a4.hanar-focus-app.pages.dev/) —🕯️ Hanar.focus: A responsive focus app featuring candlelit photography, warm bronze accents, and an ambient focus timer.
-- <video src="./assets/hanar-focus-demo.mp4" controls muted playsinline width="800">
+- [**Hanar.focusapp**](https://github.com/Hana-Romdhani/Hanar.focusapp) |  [**live**](https://856792a4.hanar-focus-app.pages.dev/) —🕯️ Hanar.focus: A responsive focus app featuring candlelit photography, warm bronze accents, and an ambient focus timer. <video src="./assets/hanar-focus-demo.mp4" controls muted playsinline width="800">
   Your browser cannot play the embedded video.
 </video>[▶️ Watch the Hanar Focus Studio demo](./assets/hanar-focus-demo.mp4)
 
