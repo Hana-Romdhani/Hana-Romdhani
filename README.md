@@ -43,10 +43,9 @@ I'm a **Software Engineering** , specializing in **Full-Stack Web Development** 
 
 ---
 ### 🧩 Recent Projects
-- [**Hanar.focusapp**](https://github.com/Hana-Romdhani/Hanar.focusapp) — A responsive focus app with candlelit photography, warm bronze accents, and elegant typography.
+- [**Hanar.focusapp**](https://github.com/Hana-Romdhani/Hanar.focusapp) |  [**live**](https://856792a4.hanar-focus-app.pages.dev/) — A responsive focus app with candlelit photography, warm bronze accents, and elegant typography.
 - [**AI Job Tracker Automation**](https://github.com/Hana-Romdhani/ai-job-tracker-automation) — AI-powered job application tracking and automation using n8n, Ollama, MongoDB Atlas and Streamlit.
 - [**SCADA Monitoring Platform**](https://github.com/Hana-Romdhani/scada-monitoring-platform)
-
 ---
 ### 📈 GitHub Stats
 ![Hana's GitHub stats](https://github-readme-stats.vercel.app/api?username=Hana-Romdhani&show_icons=true&theme=radical)
