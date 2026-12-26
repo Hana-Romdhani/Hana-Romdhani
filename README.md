@@ -6,14 +6,7 @@ I'm a **Software Engineering** , specializing in **Full-Stack Web Development** 
 - 🔧 Skilled in **Frontend**, **Backend**, and **Cloud Deployment**.
 - 📚 Constantly learning and exploring new frameworks, languages, and methodologies.
 - 📫 **How to reach me**: [LinkedIn](https://www.linkedin.com/in/romdhani-hana) | [Email](hanaromdhani98@gmail.com) | 
-### 🎬 Hanar Focus Studio Demo
-<video src="./assets/hanar-focus-demo.mp4" controls muted playsinline width="800">
-  Your browser cannot play the embedded video.
-</video>
 
-[▶️ Watch the Hanar Focus Studio demo](./assets/hanar-focus-demo.mp4)
-
----
 # 💻 Tech Stack
 <!-- Badges from https://github.com/Ileriayo/markdown-badges -->
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
@@ -51,6 +44,10 @@ I'm a **Software Engineering** , specializing in **Full-Stack Web Development** 
 ---
 ### 🧩 Recent Projects
 - [**Hanar.focusapp**](https://github.com/Hana-Romdhani/Hanar.focusapp) |  [**live**](https://856792a4.hanar-focus-app.pages.dev/) —🕯️ Hanar.focus: A responsive focus app featuring candlelit photography, warm bronze accents, and an ambient focus timer.
+- <video src="./assets/hanar-focus-demo.mp4" controls muted playsinline width="800">
+  Your browser cannot play the embedded video.
+</video>[▶️ Watch the Hanar Focus Studio demo](./assets/hanar-focus-demo.mp4)
+
 - [**AI Job Tracker Automation**](https://github.com/Hana-Romdhani/ai-job-tracker-automation) — AI-powered job application tracking and automation using n8n, Ollama, MongoDB Atlas and Streamlit.
 - [**SCADA Monitoring Platform**](https://github.com/Hana-Romdhani/scada-monitoring-platform)
 ---
