@@ -6,6 +6,13 @@ I'm a **Software Engineering** , specializing in **Full-Stack Web Development** 
 - 🔧 Skilled in **Frontend**, **Backend**, and **Cloud Deployment**.
 - 📚 Constantly learning and exploring new frameworks, languages, and methodologies.
 - 📫 **How to reach me**: [LinkedIn](https://www.linkedin.com/in/romdhani-hana) | [Email](hanaromdhani98@gmail.com) | 
+### 🎬 Hanar Focus Studio Demo
+<video src="./assets/hanar-focus-demo.mp4" controls muted playsinline width="800">
+  Your browser cannot play the embedded video.
+</video>
+
+[▶️ Watch the Hanar Focus Studio demo](./assets/hanar-focus-demo.mp4)
+
 ---
 # 💻 Tech Stack
 <!-- Badges from https://github.com/Ileriayo/markdown-badges -->
