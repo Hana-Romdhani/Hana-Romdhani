@@ -47,7 +47,7 @@ I'm a **Software Engineering** , specializing in **Full-Stack Web Development** 
   Your browser cannot play the embedded video.
 </video>[▶️ Watch the Hanar Focus Studio demo](./assets/hanar-focus-demo.mp4)
 
-- [**AI Job Tracker Automation**](https://github.com/Hana-Romdhani/ai-job-tracker-automation) — AI-powered job application tracking and automation using n8n, Ollama, MongoDB Atlas and Streamlit.
+- [**AI Job Tracker Automation**](https://github.com/Hana-Romdhani/ai-job-tracker-automation) — AI-powered job application tracking and automation using n8n, Ollama, MongoDB Atlas and Streamlit.(./assets/ai-job-tracker-overview.png)(./assets/n8n.png)(./assets/mongodbcluster.png)
 - [**SCADA Monitoring Platform**](https://github.com/Hana-Romdhani/scada-monitoring-platform)
 ---
 ### 📈 GitHub Stats
