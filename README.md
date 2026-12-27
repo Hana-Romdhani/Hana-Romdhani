@@ -46,7 +46,8 @@ I'm a **Software Engineering** , specializing in **Full-Stack Web Development** 
 - [**Hanar.focusapp**](https://github.com/Hana-Romdhani/Hanar.focusapp) |  [**live**](https://856792a4.hanar-focus-app.pages.dev/) —🕯️ Hanar.focus: A responsive focus app featuring candlelit photography, warm bronze accents, and an ambient focus timer. <video src="./assets/hanar-focus-demo.mp4" controls muted playsinline width="800">
   Your browser cannot play the embedded video.
 </video>[▶️ Watch the Hanar Focus Studio demo](./assets/hanar-focus-demo.mp4)
-<img src="./assets/HanarFocusworkflowpipeline" alt="HanarFocusworkflowpipeline.png" width="300"><img src="./assets/HanarFocus.png" alt=" HanarFocus" width="300">
+
+<img src="./assets/HanarFocusworkflowpipeline.png" alt="HanarFocusworkflowpipeline" width="300"><img src="./assets/HanarFocus.png" alt=" HanarFocus" width="300">
 
 - [**AI Job Tracker Automation**](https://github.com/Hana-Romdhani/ai-job-tracker-automation)  |  [**live**](https://ai-job-tracker-automation.onrender.com) — AI-powered job application tracking and automation using n8n, Ollama, MongoDB Atlas and Streamlit.
 
